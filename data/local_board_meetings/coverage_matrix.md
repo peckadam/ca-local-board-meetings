@@ -1,6 +1,6 @@
 # Local Board Coverage Matrix
 
-- Updated: 2026-11-29T14:08:28.831773-08:00
+- Updated: 2026-11-30T21:45:06.323519-08:00
 - Boards with at least one confirmed meeting date: 44 of 45
 - Boards with at least one agenda matched to a meeting: 30 of 45
 - Cadence documented with audited source context: 32 of 45
