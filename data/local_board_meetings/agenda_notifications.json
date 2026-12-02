@@ -1,5 +1,14 @@
 {
   "notifications": {
+    "alameda-county-wdb:board-meeting:2026-12-10": {
+      "agenda_url": "https://acwdb.org/wp-content/uploads/2026/12/12.10.26-WDB-Packet.pdf",
+      "board_name": "Alameda County WDB",
+      "delivery": "sent",
+      "meeting_date": "2026-12-10",
+      "meeting_type": "Board Meeting",
+      "recorded_at": "2026-12-02T13:09:15.588370+00:00",
+      "sha256": "6c20a67bf54f91913e76397e4d071be93e000918475e37adaccb495f7b27ab36"
+    },
     "alameda-county-wdb:executive-committee:2026-11-18": {
       "agenda_url": "https://acwdb.org/wp-content/uploads/2026/11/11.18.26-EC-Packet-FINAL.pdf",
       "board_name": "Alameda County WDB",
@@ -215,6 +224,15 @@
       "meeting_type": "Executive Committee",
       "recorded_at": "2026-11-09T23:47:38.760448+00:00",
       "sha256": "f109a18bf36d9dce8ad7c833e0d8a17943897d94841c1562dbe794fc1adae3f5"
+    },
+    "stanislaus-county-wdb:board-meeting:2026-12-07": {
+      "agenda_url": "https://www.stanworkforce.com/media/jyhhqlkd/wdb-pkt_12-7-26.pdf",
+      "board_name": "Stanislaus County WDB",
+      "delivery": "sent",
+      "meeting_date": "2026-12-07",
+      "meeting_type": "Board Meeting",
+      "recorded_at": "2026-12-02T13:09:14.629400+00:00",
+      "sha256": "373b75a1edd5f94be46dea3b18f3207a7e7b1c11b05ddb311ce9e2a6d7883ea8"
     },
     "tulare-county-wib:board-meeting:2026-11-18": {
       "agenda_url": "https://www.tularewib.org/_files/ugd/58cba3_801dc5add6904db6b5c64462c107616d.pdf",

@@ -1,12 +1,12 @@
 # Local Board Coverage Matrix
 
-- Updated: 2026-11-30T21:45:06.323519-08:00
+- Updated: 2026-12-02T05:04:00.653881-08:00
 - Boards with at least one confirmed meeting date: 44 of 45
 - Boards with at least one agenda matched to a meeting: 30 of 45
 - Cadence documented with audited source context: 32 of 45
 - Cadence still partial: 13 of 45
-- Boards with at least one future meeting listed: 16 of 45
-- Boards needing meeting-coverage review: 33
+- Boards with at least one future meeting listed: 17 of 45
+- Boards needing meeting-coverage review: 32
 - Boards with all authoritative source access blocked: 2
 - Boards with a degraded secondary endpoint or verified fallback: 4
 
@@ -22,7 +22,7 @@
 
 | Board / local area | Meeting date ever found | Latest date | Agenda ever matched | Future meetings / agendas | Primary cadence | Coverage signal | Source context | Fetch |
 |---|---:|---|---:|---:|---|---|---|---|
-| Alameda County WDB / Alameda County (excluding Oakland) | yes | 2026-11-18 | yes | 0 / 0 | Quarterly | No future meeting despite known cadence | documented | ok |
+| Alameda County WDB / Alameda County (excluding Oakland) | yes | 2026-12-10 | yes | 1 / 1 | Quarterly | Future meeting listed | documented | ok |
 | Anaheim WDB / City of Anaheim | yes | 2026-06-17 | yes | 0 / 0 | Every other month | Source access blocked (agenda/schedule); No future meeting despite known cadence | documented | blocked |
 | Contra Costa County WDB / Contra Costa County | yes | 2026-09-16 | yes | 0 / 0 | Quarterly | No future meeting despite known cadence | documented | ok |
 | Foothill WDB / Pasadena, Arcadia, Duarte, Monrovia, Sierra Madre, South Pasadena | yes | 2026-11-04 | yes | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
@@ -46,11 +46,11 @@
 | Orange County WDB / Orange County | yes | 2026-10-28 | yes | 0 / 0 | Not established | No future date; cadence unknown | documented | ok |
 | Richmond WDB / City of Richmond | yes | 2026-11-12 | yes | 0 / 0 | Every other month | No future meeting despite known cadence | documented | ok |
 | Riverside County WDB / Riverside County | yes | 2026-12-09 | yes | 2 / 0 | Other published cadence | Source partly degraded (agenda/executive/schedule); Future meeting listed | documented | degraded |
-| SELACO WDB / Artesia, Bellflower, Cerritos, Downey, Lakewood, Norwalk | yes | 2026-11-30 | NO | 2 / 0 | Not established | Future meeting listed | partial | ok |
+| SELACO WDB / Artesia, Bellflower, Cerritos, Downey, Lakewood, Norwalk | yes | 2026-11-30 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | Sacramento (SETA) / Sacramento County | yes | 2026-11-25 | NO | 0 / 0 | Every other month | No future meeting despite known cadence | documented | ok |
 | San Benito County WDB / San Benito County | yes | 2021-10-12 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | San Bernardino County WDB / San Bernardino County | yes | 2026-04-29 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
-| San Diego Workforce Partnership / San Diego County | yes | 2027-03-11 | yes | 8 / 0 | Other published cadence | Future meeting listed | partial | ok |
+| San Diego Workforce Partnership / San Diego County | yes | 2027-03-11 | yes | 7 / 0 | Other published cadence | Future meeting listed | partial | ok |
 | San Francisco OEWD / San Francisco City/County | yes | 2026-05-06 | NO | 0 / 0 | Quarterly | No future meeting despite known cadence | partial | ok |
 | San Joaquin County WorkNet / San Joaquin County | yes | 2026-12-16 | yes | 1 / 0 | Other published cadence | Future meeting listed | documented | ok |
 | San Luis Obispo County WDB / San Luis Obispo County | yes | 2026-12-09 | yes | 1 / 0 | Quarterly | Future meeting listed | documented | ok |
@@ -61,9 +61,9 @@
 | Solano County WDB / Solano County | yes | 2026-11-20 | NO | 0 / 0 | Every other month | No future meeting despite known cadence | documented | ok |
 | Sonoma County WDB / Sonoma County | yes | 2026-12-09 | yes | 1 / 0 | Other published cadence | Future meeting listed | documented | ok |
 | South Bay WIB / Inglewood, Torrance, Carson, Hawthorne, Lawndale, El Segundo, Gardena, Lomita, Hermosa Beach, and Manhattan Beach, Redondo Beach | yes | 2026-11-12 | yes | 0 / 0 | Other published cadence | No future meeting despite known cadence | documented | ok |
-| Stanislaus County WDB / Stanislaus County | yes | 2026-12-07 | yes | 1 / 0 | Not established | Future meeting listed | documented | ok |
+| Stanislaus County WDB / Stanislaus County | yes | 2026-12-07 | yes | 1 / 1 | Not established | Future meeting listed | documented | ok |
 | Tulare County WIB / Tulare County | yes | 2026-12-09 | yes | 1 / 0 | Monthly | Future meeting listed | documented | ok |
 | Ventura County WDB / Ventura County | yes | 2027-05-13 | yes | 7 / 0 | Other published cadence | Future meeting listed | documented | ok |
 | Verdugo WDB / Burbank, Glendale, La Cañada Flintridge | yes | 2026-03-11 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
-| Workforce Alliance North Bay / Lake, Marin, Mendocino, Napa | yes | 2026-11-10 | yes | 0 / 0 | Not established | No future date; cadence unknown | documented | ok |
+| Workforce Alliance North Bay / Lake, Marin, Mendocino, Napa | yes | 2026-12-10 | yes | 1 / 0 | Not established | Future meeting listed | documented | ok |
 | Yolo County WDB / Yolo County | NO |  | NO | 0 / 0 | Every other month | No meeting date ever found; No future meeting despite known cadence | partial | ok |
