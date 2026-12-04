@@ -171,6 +171,15 @@
       "recorded_at": "2026-10-14T19:22:22.225537+00:00",
       "sha256": "92b113a7e70d6b6626c1104213fcb1ec898a2a5e9de4ec62ca3770a45d5371fe"
     },
+    "santa-cruz-county-wdb:board-meeting:2026-12-09": {
+      "agenda_url": "https://workforcescc.com/wp-content/uploads/2026/12/12.9.26-WDB-Full-Board-Meeting.pdf",
+      "board_name": "Santa Cruz County WDB",
+      "delivery": "sent",
+      "meeting_date": "2026-12-09",
+      "meeting_type": "Board Meeting",
+      "recorded_at": "2026-12-04T22:30:09.290916+00:00",
+      "sha256": "1e5485c1d88a7e9214c87e650c4a9f069f92916da5cf7aa35f2aa6439376d5fe"
+    },
     "santa-cruz-county-wdb:executive-committee:2026-10-28": {
       "agenda_url": "https://workforcescc.com/wp-content/uploads/2026/10/10.28.26-Agenda-Packet.pdf",
       "board_name": "Santa Cruz County WDB",
@@ -216,6 +225,15 @@
       "recorded_at": "2026-11-20T22:15:26.939914+00:00",
       "sha256": "8452bdbe0df02fccac92bc3554818c61824d53e68b770e964fc96afba738e6ec"
     },
+    "sonoma-county-wdb:executive-committee:2026-12-09": {
+      "agenda_url": "https://s42248.pcdn.co/wp-content/uploads/12-09-2026-WIBE-Agenda-Packet-2.pdf",
+      "board_name": "Sonoma County WDB",
+      "delivery": "sent",
+      "meeting_date": "2026-12-09",
+      "meeting_type": "Executive Committee",
+      "recorded_at": "2026-12-04T22:30:10.481553+00:00",
+      "sha256": "47978f7f35f115b9324a83f2c471079d540f115643fe217d3fa21a6f93442d31"
+    },
     "south-bay-wib:executive-committee:2026-11-12": {
       "agenda_url": "https://www.sbwib.org/_files/ugd/b8c0dc_879a6c2cb63341cc95f2113cfbc30aab.pdf",
       "board_name": "South Bay WIB",
@@ -224,6 +242,15 @@
       "meeting_type": "Executive Committee",
       "recorded_at": "2026-11-09T23:47:38.760448+00:00",
       "sha256": "f109a18bf36d9dce8ad7c833e0d8a17943897d94841c1562dbe794fc1adae3f5"
+    },
+    "south-bay-wib:executive-committee:2026-12-10": {
+      "agenda_url": "https://www.sbwib.org/_files/ugd/b8c0dc_843e751dd8804d64834b3b2e299d6b08.pdf",
+      "board_name": "South Bay WIB",
+      "delivery": "sent",
+      "meeting_date": "2026-12-10",
+      "meeting_type": "Executive Committee",
+      "recorded_at": "2026-12-04T22:30:11.654498+00:00",
+      "sha256": "03343c6da37fd5d0f51390236f60b39cb8bff0711a57ad93c56919f0458ee57d"
     },
     "stanislaus-county-wdb:board-meeting:2026-12-07": {
       "agenda_url": "https://www.stanworkforce.com/media/jyhhqlkd/wdb-pkt_12-7-26.pdf",
@@ -251,6 +278,15 @@
       "meeting_type": "Board Meeting",
       "recorded_at": "2026-10-08T20:42:29.690015+00:00",
       "sha256": "fefe9b25a4d78ea1d96e819bdddfb53a117508268b5167dc9aac08aaddd7e2ff"
+    },
+    "ventura-county-wdb:board-meeting:2026-12-10": {
+      "agenda_url": "http://vcportal.ventura.org/wdb/current-meeting-packets/2026-12-10-wdb-meeting-packet.pdf",
+      "board_name": "Ventura County WDB",
+      "delivery": "sent",
+      "meeting_date": "2026-12-10",
+      "meeting_type": "Board Meeting",
+      "recorded_at": "2026-12-04T22:30:15.622908+00:00",
+      "sha256": "d28cf16ce35d51fe115934414dbecac7058b5795fa1084304dcedbdd3f7ae5bc"
     },
     "workforce-alliance-north-bay:executive-committee:2026-11-10": {
       "agenda_url": "https://www.workforcealliancenorthbay.org/wp-content/uploads/2026/11/Workforce-Allliance-Executive-Committee-Meeting-Agenda-11-10-2026.pdf",
