@@ -1,6 +1,6 @@
 # Local Board Coverage Matrix
 
-- Updated: 2026-12-04T14:28:38.266745-08:00
+- Updated: 2026-12-05T14:16:19.885244-08:00
 - Boards with at least one confirmed meeting date: 44 of 45
 - Boards with at least one agenda matched to a meeting: 30 of 45
 - Cadence documented with audited source context: 32 of 45
@@ -62,7 +62,7 @@
 | Sonoma County WDB / Sonoma County | yes | 2026-12-09 | yes | 1 / 1 | Other published cadence | Future meeting listed | documented | ok |
 | South Bay WIB / Inglewood, Torrance, Carson, Hawthorne, Lawndale, El Segundo, Gardena, Lomita, Hermosa Beach, and Manhattan Beach, Redondo Beach | yes | 2026-12-10 | yes | 1 / 1 | Other published cadence | Future meeting listed | documented | ok |
 | Stanislaus County WDB / Stanislaus County | yes | 2026-12-07 | yes | 1 / 1 | Not established | Future meeting listed | documented | ok |
-| Tulare County WIB / Tulare County | yes | 2026-12-09 | yes | 1 / 0 | Monthly | Future meeting listed | documented | ok |
+| Tulare County WIB / Tulare County | yes | 2026-12-09 | yes | 1 / 1 | Monthly | Future meeting listed | documented | ok |
 | Ventura County WDB / Ventura County | yes | 2027-05-13 | yes | 6 / 1 | Other published cadence | Future meeting listed | documented | ok |
 | Verdugo WDB / Burbank, Glendale, La Cañada Flintridge | yes | 2026-03-11 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | Workforce Alliance North Bay / Lake, Marin, Mendocino, Napa | yes | 2026-12-10 | yes | 1 / 0 | Not established | Future meeting listed | documented | ok |

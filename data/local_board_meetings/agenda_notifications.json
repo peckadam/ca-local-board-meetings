@@ -270,6 +270,15 @@
       "recorded_at": "2026-11-14T19:56:10.447827+00:00",
       "sha256": "8b30b2492df9ac0a9f9981fb5003e2798fd0f0894d4d0305f85af93f7ac9828d"
     },
+    "tulare-county-wib:board-meeting:2026-12-09": {
+      "agenda_url": "https://www.tularewib.org/_files/ugd/58cba3_1dc7205b5edc4dc5a0abe85a0533b7d6.pdf",
+      "board_name": "Tulare County WIB",
+      "delivery": "sent",
+      "meeting_date": "2026-12-09",
+      "meeting_type": "Board Meeting",
+      "recorded_at": "2026-12-05T22:17:56.129173+00:00",
+      "sha256": "61897a0b62541addc416bc23289f82d1112c262df11b09df7ae30ea6e5f555da"
+    },
     "ventura-county-wdb:board-meeting:2026-10-08": {
       "agenda_url": "http://vcportal.ventura.org/wdb/current-meeting-packets/2026-10-08-wdb-meeting-packet.pdf",
       "board_name": "Ventura County WDB",
