@@ -1,13 +1,13 @@
 # Local Board Coverage Matrix
 
-- Updated: 2026-12-05T14:16:19.885244-08:00
+- Updated: 2026-12-06T14:21:19.450062-08:00
 - Boards with at least one confirmed meeting date: 44 of 45
 - Boards with at least one agenda matched to a meeting: 30 of 45
 - Cadence documented with audited source context: 32 of 45
 - Cadence still partial: 13 of 45
 - Boards with at least one future meeting listed: 18 of 45
 - Boards needing meeting-coverage review: 31
-- Boards with all authoritative source access blocked: 2
+- Boards with all authoritative source access blocked: 3
 - Boards with a degraded secondary endpoint or verified fallback: 4
 
 `NO` and `review` cells are the active manual-research queue. Cadence is never used to publish an unconfirmed meeting.
@@ -17,14 +17,14 @@
 - No confirmed meeting notice/date: Yolo County WDB
 - No agenda ever matched to a meeting: Humboldt County WDB, Los Angeles County WDB, Monterey County WDB, Mother Lode Workforce Development Board, North Central Counties (NCCC), Oakland WDB, SELACO WDB, Sacramento (SETA), San Benito County WDB, San Bernardino County WDB, San Francisco OEWD, Santa Ana WDB, Solano County WDB, Verdugo WDB, Yolo County WDB
 - Cadence/source context still partial: Foothill WDB, Imperial County WDB, Kings County WDB, Monterey County WDB, Northern Rural Training (NoRTEC), Oakland WDB, SELACO WDB, San Benito County WDB, San Bernardino County WDB, San Diego Workforce Partnership, San Francisco OEWD, Verdugo WDB, Yolo County WDB
-- Source access blocked this run: Anaheim WDB, Kings County WDB
+- Source access blocked this run: Anaheim WDB, Contra Costa County WDB, Kings County WDB
 - Source partly degraded this run: Kern/Inyo/Mono WDB, Long Beach WIN, Los Angeles County WDB, Riverside County WDB
 
 | Board / local area | Meeting date ever found | Latest date | Agenda ever matched | Future meetings / agendas | Primary cadence | Coverage signal | Source context | Fetch |
 |---|---:|---|---:|---:|---|---|---|---|
 | Alameda County WDB / Alameda County (excluding Oakland) | yes | 2026-12-10 | yes | 1 / 1 | Quarterly | Future meeting listed | documented | ok |
 | Anaheim WDB / City of Anaheim | yes | 2026-06-17 | yes | 0 / 0 | Every other month | Source access blocked (agenda/schedule); No future meeting despite known cadence | documented | blocked |
-| Contra Costa County WDB / Contra Costa County | yes | 2026-09-16 | yes | 0 / 0 | Quarterly | No future meeting despite known cadence | documented | ok |
+| Contra Costa County WDB / Contra Costa County | yes | 2026-09-16 | yes | 0 / 0 | Quarterly | Source access blocked (agenda/schedule); No future meeting despite known cadence | documented | blocked |
 | Foothill WDB / Pasadena, Arcadia, Duarte, Monrovia, Sierra Madre, South Pasadena | yes | 2026-11-04 | yes | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | Fresno Regional WDB / Fresno County | yes | 2027-04-21 | yes | 2 / 0 | Other published cadence | Future meeting listed | documented | ok |
 | Golden Sierra Workforce Board / Alpine, El Dorado, and Placer Counties | yes | 2026-11-19 | yes | 0 / 0 | Not established | No future date; cadence unknown | documented | ok |
