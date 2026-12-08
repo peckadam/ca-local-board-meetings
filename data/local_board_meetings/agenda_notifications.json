@@ -144,6 +144,15 @@
       "recorded_at": "2026-10-13T20:40:27.535472+00:00",
       "sha256": "49493d66b2e68b8295267ded4c450ebae70a27736d0186266841387d3430eb41"
     },
+    "san-luis-obispo-county-wdb:executive-committee:2026-12-09": {
+      "agenda_url": "https://www.slocounty.ca.gov/departments/social-services/workforce-development-board/forms-documents/meeting-agendas/executive-committee/exec-2026-12-09-agenda-packet",
+      "board_name": "San Luis Obispo County WDB",
+      "delivery": "sent",
+      "meeting_date": "2026-12-09",
+      "meeting_type": "Executive Committee",
+      "recorded_at": "2026-12-08T04:21:10.790405+00:00",
+      "sha256": "0856e72520f2ac29cc3a394aa8ff73905d5e552ab7df5d12298ce0f611519029"
+    },
     "santa-barbara-county-wdb:board-meeting:2026-10-16": {
       "agenda_url": "https://content.civicplus.com/api/assets/ca-santabarbaracounty/a896caf7-2abd-4cf0-ac60-71708289af69",
       "board_name": "Santa Barbara County WDB",

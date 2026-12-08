@@ -1,7 +1,7 @@
 {
   "meetings": {
     "alameda-county-wdb:board-meeting:2026-12-10": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "12/10/26 \u2013 9:00 \u2013 Noon \u2013 Quarterly Board Meeting",
         "agenda_url": "https://acwdb.org/wp-content/uploads/2026/12/12.10.26-WDB-Packet.pdf",
@@ -18,7 +18,7 @@
       }
     },
     "fresno-regional-wdb:executive-committee:2027-01-20": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -35,7 +35,7 @@
       }
     },
     "fresno-regional-wdb:executive-committee:2027-04-21": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -52,7 +52,7 @@
       }
     },
     "kern-inyo-mono-wdb:board-meeting:2026-12-16": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -69,7 +69,7 @@
       }
     },
     "long-beach-win:board-meeting:2026-12-10": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -86,7 +86,7 @@
       }
     },
     "los-angeles-county-wdb:board-meeting:2026-12-18": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -103,7 +103,7 @@
       }
     },
     "los-angeles-county-wdb:board-meeting:2027-03-19": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -119,8 +119,25 @@
         "virtual_url": ""
       }
     },
+    "madera-county-wdb:board-meeting:2026-12-07": {
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "meeting": {
+        "agenda_label": "",
+        "agenda_url": "",
+        "board_id": "madera-county-wdb",
+        "board_name": "Madera County WDB",
+        "confidence_notes": "Profiled Madera extraction: official board/executive archive rows are parsed by date, canceled/no-quorum rows are excluded, and agenda packets are date-matched.",
+        "location": "Workforce Assistance Center Executive Conference Room, 2037 W. Cleveland Avenue, Madera, CA 93637",
+        "meeting_date": "2026-12-07",
+        "meeting_type": "Board Meeting",
+        "source_page_url": "https://www.maderaworkforce.org/about/wdb-meetings/",
+        "start_time": "",
+        "timezone": "America/Los_Angeles",
+        "virtual_url": ""
+      }
+    },
     "madera-county-wdb:board-meeting:2026-12-17": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -136,8 +153,25 @@
         "virtual_url": ""
       }
     },
+    "madera-county-wdb:executive-committee:2026-12-07": {
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "meeting": {
+        "agenda_label": "",
+        "agenda_url": "",
+        "board_id": "madera-county-wdb",
+        "board_name": "Madera County WDB",
+        "confidence_notes": "Profiled Madera extraction: official board/executive archive rows are parsed by date, canceled/no-quorum rows are excluded, and agenda packets are date-matched.",
+        "location": "Workforce Assistance Center Executive Conference Room, 2037 W. Cleveland Avenue, Madera, CA 93637",
+        "meeting_date": "2026-12-07",
+        "meeting_type": "Executive Committee",
+        "source_page_url": "https://www.maderaworkforce.org/about/executive-committee-meetings/",
+        "start_time": "",
+        "timezone": "America/Los_Angeles",
+        "virtual_url": ""
+      }
+    },
     "riverside-county-wdb:board-meeting:2026-12-09": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -154,7 +188,7 @@
       }
     },
     "riverside-county-wdb:executive-committee:2026-12-09": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -290,7 +324,7 @@
       }
     },
     "san-joaquin-county-worknet:board-meeting:2026-12-16": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -307,13 +341,13 @@
       }
     },
     "san-luis-obispo-county-wdb:executive-committee:2026-12-09": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
-        "agenda_label": "",
-        "agenda_url": "",
+        "agenda_label": "EXEC-2026-12-09-Agenda-Packet",
+        "agenda_url": "https://www.slocounty.ca.gov/departments/social-services/workforce-development-board/forms-documents/meeting-agendas/executive-committee/exec-2026-12-09-agenda-packet",
         "board_id": "san-luis-obispo-county-wdb",
         "board_name": "San Luis Obispo County WDB",
-        "confidence_notes": "Profiled San Luis Obispo County meeting table; canceled rows and non-WDB events are excluded, and detail pages are followed for agenda documents. Detail page parsed for time.",
+        "confidence_notes": "Profiled San Luis Obispo County meeting table; canceled rows and non-WDB events are excluded, and detail pages are followed for agenda documents. Detail page parsed for agenda and time.",
         "location": "Department of Social Services, 3433 S Higuera St, San Luis Obispo, CA 93401 - Room 101",
         "meeting_date": "2026-12-09",
         "meeting_type": "Executive Committee",
@@ -324,7 +358,7 @@
       }
     },
     "santa-clara-county-work2future:board-meeting:2026-12-10": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -341,7 +375,7 @@
       }
     },
     "santa-cruz-county-wdb:board-meeting:2026-12-09": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "Agenda",
         "agenda_url": "https://workforcescc.com/wp-content/uploads/2026/12/12.9.26-WDB-Full-Board-Meeting.pdf",
@@ -358,7 +392,7 @@
       }
     },
     "sonoma-county-wdb:executive-committee:2026-12-09": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "12-09-2026 WIBE Agenda Packet",
         "agenda_url": "https://s42248.pcdn.co/wp-content/uploads/12-09-2026-WIBE-Agenda-Packet-2.pdf",
@@ -375,7 +409,7 @@
       }
     },
     "south-bay-wib:executive-committee:2026-12-10": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "December 10, 2026",
         "agenda_url": "https://www.sbwib.org/_files/ugd/b8c0dc_843e751dd8804d64834b3b2e299d6b08.pdf",
@@ -392,7 +426,7 @@
       }
     },
     "stanislaus-county-wdb:board-meeting:2026-12-07": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "Download the latest agenda",
         "agenda_url": "https://www.stanworkforce.com/media/jyhhqlkd/wdb-pkt_12-7-26.pdf",
@@ -409,7 +443,7 @@
       }
     },
     "tulare-county-wib:board-meeting:2026-12-09": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "2026 Board Agendas - December",
         "agenda_url": "https://www.tularewib.org/_files/ugd/58cba3_1dc7205b5edc4dc5a0abe85a0533b7d6.pdf",
@@ -426,7 +460,7 @@
       }
     },
     "ventura-county-wdb:board-meeting:2026-12-10": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "Meeting Packet",
         "agenda_url": "http://vcportal.ventura.org/wdb/current-meeting-packets/2026-12-10-wdb-meeting-packet.pdf",
@@ -443,7 +477,7 @@
       }
     },
     "ventura-county-wdb:board-meeting:2027-02-18": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -460,7 +494,7 @@
       }
     },
     "ventura-county-wdb:board-meeting:2027-04-15": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -477,7 +511,7 @@
       }
     },
     "ventura-county-wdb:executive-committee:2027-01-14": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -494,7 +528,7 @@
       }
     },
     "ventura-county-wdb:executive-committee:2027-03-18": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -511,7 +545,7 @@
       }
     },
     "ventura-county-wdb:executive-committee:2027-05-13": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
         "agenda_label": "",
         "agenda_url": "",
@@ -528,10 +562,10 @@
       }
     },
     "workforce-alliance-north-bay:board-meeting:2026-12-10": {
-      "last_seen_at": "2026-12-06T14:21:19.450062-08:00",
+      "last_seen_at": "2026-12-07T20:19:49.208648-08:00",
       "meeting": {
-        "agenda_label": "",
-        "agenda_url": "",
+        "agenda_label": "Agenda",
+        "agenda_url": "https://www.workforcealliancenorthbay.org/wp-content/uploads/2026/12/Workforce-Alliance-Regional-Board_-AGENDA-12-10-2026-1.pdf",
         "board_id": "workforce-alliance-north-bay",
         "board_name": "Workforce Alliance North Bay",
         "confidence_notes": "Profiled sectioned extraction: dates are scoped to the official board or executive committee section and canceled rows are excluded.",
@@ -545,6 +579,6 @@
       }
     }
   },
-  "updated_at": "2026-12-06T14:21:19.450062-08:00",
+  "updated_at": "2026-12-07T20:19:49.208648-08:00",
   "version": 1
 }
