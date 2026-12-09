@@ -8,7 +8,7 @@
         "2026-12-10"
       ],
       "board_name": "Alameda County WDB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Alameda County (excluding Oakland)",
       "meeting_dates": [
         "2026-02-25",
@@ -73,7 +73,7 @@
         "2026-10-21"
       ],
       "board_name": "Fresno Regional WDB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Fresno County",
       "meeting_dates": [
         "2026-07-15",
@@ -134,7 +134,7 @@
         "2026-09-03"
       ],
       "board_name": "Kern/Inyo/Mono WDB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Kern, Inyo, and Mono Counties",
       "meeting_dates": [
         "2025-02-06",
@@ -172,7 +172,7 @@
         "2026-06-11"
       ],
       "board_name": "Long Beach WIN",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Cities of Long Beach and Signal Hill",
       "meeting_dates": [
         "2026-04-02",
@@ -200,7 +200,7 @@
     "los-angeles-county-wdb": {
       "agenda_dates": [],
       "board_name": "Los Angeles County WDB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Los Angeles County",
       "meeting_dates": [
         "2026-03-20",
@@ -215,7 +215,7 @@
         "2026-10-15"
       ],
       "board_name": "Madera County WDB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Madera County",
       "meeting_dates": [
         "2026-02-19",
@@ -351,7 +351,7 @@
         "2026-08-12"
       ],
       "board_name": "Riverside County WDB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Riverside County",
       "meeting_dates": [
         "2026-02-25",
@@ -367,7 +367,7 @@
     "sacramento-seta": {
       "agenda_dates": [],
       "board_name": "Sacramento (SETA)",
-      "last_meeting_seen_at": "2026-11-25T15:35:55.287306-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Sacramento County",
       "meeting_dates": [
         "2026-07-09",
@@ -375,7 +375,13 @@
         "2026-09-10",
         "2026-09-23",
         "2026-11-12",
-        "2026-11-25"
+        "2026-11-25",
+        "2027-01-07",
+        "2027-01-27",
+        "2027-03-04",
+        "2027-03-24",
+        "2027-05-06",
+        "2027-05-26"
       ]
     },
     "san-benito-county-wdb": {
@@ -404,7 +410,7 @@
         "2026-09-28"
       ],
       "board_name": "San Diego Workforce Partnership",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "San Diego County",
       "meeting_dates": [
         "2026-05-14",
@@ -441,7 +447,7 @@
         "2026-05-27"
       ],
       "board_name": "San Joaquin County WorkNet",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "San Joaquin County",
       "meeting_dates": [
         "2026-02-25",
@@ -461,7 +467,7 @@
         "2026-12-09"
       ],
       "board_name": "San Luis Obispo County WDB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "San Luis Obispo County",
       "meeting_dates": [
         "2026-05-06",
@@ -507,7 +513,7 @@
         "2026-10-15"
       ],
       "board_name": "Santa Clara County (work2future)",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "San Jose & Santa Clara",
       "meeting_dates": [
         "2026-04-14",
@@ -526,7 +532,7 @@
         "2026-12-09"
       ],
       "board_name": "Santa Cruz County WDB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Santa Cruz County",
       "meeting_dates": [
         "2026-02-04",
@@ -573,7 +579,7 @@
         "2026-12-09"
       ],
       "board_name": "Sonoma County WDB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Sonoma County",
       "meeting_dates": [
         "2026-06-10",
@@ -595,7 +601,7 @@
         "2026-12-10"
       ],
       "board_name": "South Bay WIB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Inglewood, Torrance, Carson, Hawthorne, Lawndale, El Segundo, Gardena, Lomita, Hermosa Beach, and Manhattan Beach, Redondo Beach",
       "meeting_dates": [
         "2026-05-05",
@@ -633,7 +639,7 @@
         "2026-12-09"
       ],
       "board_name": "Tulare County WIB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Tulare County",
       "meeting_dates": [
         "2026-05-04",
@@ -652,7 +658,7 @@
         "2026-12-10"
       ],
       "board_name": "Ventura County WDB",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Ventura County",
       "meeting_dates": [
         "2026-01-15",
@@ -688,7 +694,7 @@
         "2026-12-10"
       ],
       "board_name": "Workforce Alliance North Bay",
-      "last_meeting_seen_at": "2026-12-07T20:19:49.208648-08:00",
+      "last_meeting_seen_at": "2026-12-08T17:16:46.090783-08:00",
       "local_area": "Lake, Marin, Mendocino, Napa",
       "meeting_dates": [
         "2026-05-05",
@@ -707,6 +713,6 @@
       "meeting_dates": []
     }
   },
-  "updated_at": "2026-12-07T20:19:49.208648-08:00",
+  "updated_at": "2026-12-08T17:16:46.090783-08:00",
   "version": 1
 }

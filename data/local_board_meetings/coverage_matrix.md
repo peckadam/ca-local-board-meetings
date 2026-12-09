@@ -1,6 +1,6 @@
 # Local Board Coverage Matrix
 
-- Updated: 2026-12-07T20:19:49.208648-08:00
+- Updated: 2026-12-08T17:16:46.090783-08:00
 - Boards with at least one confirmed meeting date: 44 of 45
 - Boards with at least one agenda matched to a meeting: 30 of 45
 - Cadence documented with audited source context: 32 of 45
@@ -35,7 +35,7 @@
 | Long Beach WIN / Cities of Long Beach and Signal Hill | yes | 2026-12-10 | yes | 1 / 0 | Every other month | Source partly degraded (agenda); Future meeting listed | documented | degraded |
 | Los Angeles City WDB / City of Los Angeles | yes | 2026-09-24 | yes | 0 / 0 | Quarterly | No future meeting despite known cadence | documented | ok |
 | Los Angeles County WDB / Los Angeles County | yes | 2027-06-25 | NO | 2 / 0 | Quarterly | Source partly degraded (agenda/schedule); Future meeting listed | documented | degraded |
-| Madera County WDB / Madera County | yes | 2026-12-17 | yes | 3 / 0 | Every other month | Future meeting listed | documented | ok |
+| Madera County WDB / Madera County | yes | 2026-12-17 | yes | 1 / 0 | Every other month | Future meeting listed | documented | ok |
 | Merced County WDB / Merced County | yes | 2026-06-08 | yes | 0 / 0 | Quarterly | No future meeting despite known cadence | documented | ok |
 | Monterey County WDB / Monterey County | yes | 2026-06-25 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | Mother Lode Workforce Development Board / Amador, Calaveras, Mariposa, and Tuolumne Counties | yes | 2026-11-19 | NO | 0 / 0 | Quarterly | No future meeting despite known cadence | documented | ok |
@@ -47,7 +47,7 @@
 | Richmond WDB / City of Richmond | yes | 2026-11-12 | yes | 0 / 0 | Every other month | No future meeting despite known cadence | documented | ok |
 | Riverside County WDB / Riverside County | yes | 2026-12-09 | yes | 2 / 0 | Other published cadence | Source partly degraded (agenda/executive/schedule); Future meeting listed | documented | degraded |
 | SELACO WDB / Artesia, Bellflower, Cerritos, Downey, Lakewood, Norwalk | yes | 2026-11-30 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
-| Sacramento (SETA) / Sacramento County | yes | 2026-11-25 | NO | 0 / 0 | Every other month | No future meeting despite known cadence | documented | ok |
+| Sacramento (SETA) / Sacramento County | yes | 2027-05-26 | NO | 6 / 0 | Every other month | Future meeting listed | documented | ok |
 | San Benito County WDB / San Benito County | yes | 2021-10-12 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | San Bernardino County WDB / San Bernardino County | yes | 2026-04-29 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | San Diego Workforce Partnership / San Diego County | yes | 2027-03-11 | yes | 7 / 0 | Other published cadence | Future meeting listed | partial | ok |
@@ -61,7 +61,7 @@
 | Solano County WDB / Solano County | yes | 2026-11-20 | NO | 0 / 0 | Every other month | No future meeting despite known cadence | documented | ok |
 | Sonoma County WDB / Sonoma County | yes | 2026-12-09 | yes | 1 / 1 | Other published cadence | Future meeting listed | documented | ok |
 | South Bay WIB / Inglewood, Torrance, Carson, Hawthorne, Lawndale, El Segundo, Gardena, Lomita, Hermosa Beach, and Manhattan Beach, Redondo Beach | yes | 2026-12-10 | yes | 1 / 1 | Other published cadence | Future meeting listed | documented | ok |
-| Stanislaus County WDB / Stanislaus County | yes | 2026-12-07 | yes | 1 / 1 | Not established | Future meeting listed | documented | ok |
+| Stanislaus County WDB / Stanislaus County | yes | 2026-12-07 | yes | 0 / 0 | Not established | No future date; cadence unknown | documented | ok |
 | Tulare County WIB / Tulare County | yes | 2026-12-09 | yes | 1 / 1 | Monthly | Future meeting listed | documented | ok |
 | Ventura County WDB / Ventura County | yes | 2027-05-13 | yes | 6 / 1 | Other published cadence | Future meeting listed | documented | ok |
 | Verdugo WDB / Burbank, Glendale, La Cañada Flintridge | yes | 2026-03-11 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
