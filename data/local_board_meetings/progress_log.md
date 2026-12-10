@@ -2557,3 +2557,23 @@ Moved Permanently
 - Warning: Riverside County WDB - executive - HTTP Error 403: Forbidden
 - Warning: Workforce Alliance North Bay - agenda - Agenda location enrichment failed: HTTP Error 404: Not Found
 
+## 2026-12-09T21:40:05.995766-08:00 (dry-run)
+
+- Boards checked: 45
+- Meetings found: 37
+- Missing agendas within 72 hours: 4
+- Agenda notifications sent: 1
+- Boards with meeting history: 44 of 45
+- Boards with agenda history: 30 of 45
+- Failures requiring human review: 3
+- Degraded source warnings: 6
+- Review: Anaheim WDB - https://www.anaheim.net/AgendaCenter/Workforce-Development-Board-24 - HTTP Error 403: Forbidden
+- Review: Contra Costa County WDB - https://contra-costa.legistar.com/Calendar.aspx - HTTP Error 403: Forbidden
+- Review: Kings County WDB - https://www.countyofkingsca.gov/departments/general-services/jto - HTTP Error 403: Forbidden
+- Warning: Kern/Inyo/Mono WDB - agenda,schedule - HTTP Error 403: Forbidden
+- Warning: Kern/Inyo/Mono WDB - executive - HTTP Error 403: Forbidden
+- Warning: Long Beach WIN - agenda - robots.txt disallows fetching https://longbeach.primegov.com/api/v2/PublicPortal/ListUpcomingMeetingsByCommitteeId?committeeId=126
+- Warning: Los Angeles County WDB - agenda,schedule - HTTP Error 403: Forbidden
+- Warning: Riverside County WDB - agenda,schedule - HTTP Error 403: Forbidden
+- Warning: Riverside County WDB - executive - HTTP Error 403: Forbidden
+

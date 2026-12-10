@@ -306,6 +306,15 @@
       "recorded_at": "2026-12-04T22:30:15.622908+00:00",
       "sha256": "d28cf16ce35d51fe115934414dbecac7058b5795fa1084304dcedbdd3f7ae5bc"
     },
+    "workforce-alliance-north-bay:board-meeting:2026-12-10": {
+      "agenda_url": "https://www.workforcealliancenorthbay.org/wp-content/uploads/2026/12/Workforce-Alliance-Regional-Board_-AGENDA-12-10-2026-2.pdf",
+      "board_name": "Workforce Alliance North Bay",
+      "delivery": "sent",
+      "meeting_date": "2026-12-10",
+      "meeting_type": "Board Meeting",
+      "recorded_at": "2026-12-10T05:42:04.353666+00:00",
+      "sha256": "6d196491322a9197ca5406e76a26573b3e8f037dc5307342b34aef0895aa0aa8"
+    },
     "workforce-alliance-north-bay:executive-committee:2026-11-10": {
       "agenda_url": "https://www.workforcealliancenorthbay.org/wp-content/uploads/2026/11/Workforce-Allliance-Executive-Committee-Meeting-Agenda-11-10-2026.pdf",
       "board_name": "Workforce Alliance North Bay",
