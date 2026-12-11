@@ -171,6 +171,15 @@
       "recorded_at": "2026-11-18T22:36:13.199683+00:00",
       "sha256": "b9f3940615446bbed477409dc4fccf4164305f28a64bc9710516c19ee6a49d86"
     },
+    "santa-clara-county-work2future:board-meeting:2026-12-10": {
+      "agenda_url": "https://www.work2future.org/wp-content/uploads/2026/12/2026_12_10-BoardAgendaUpdated.pdf",
+      "board_name": "Santa Clara County (work2future)",
+      "delivery": "sent",
+      "meeting_date": "2026-12-10",
+      "meeting_type": "Board Meeting",
+      "recorded_at": "2026-12-11T07:37:36.764348+00:00",
+      "sha256": "053c7f9a07b6c868d1681289a57a8b1cb1f6a48352f775e0c642817a7e1ba753"
+    },
     "santa-clara-county-work2future:executive-committee:2026-10-15": {
       "agenda_url": "https://www.work2future.org/wp-content/uploads/2026/10/20261015_ExecCmte_Agenda.pdf",
       "board_name": "Santa Clara County (work2future)",
