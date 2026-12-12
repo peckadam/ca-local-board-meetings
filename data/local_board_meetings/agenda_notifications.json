@@ -126,6 +126,15 @@
       "recorded_at": "2026-09-24T21:42:38.744587+00:00",
       "sha256": "5b1d4e2e8ca6bddcec4ebd68d9c3e4a1fee64ed146335883f49f9ab44796011f"
     },
+    "san-joaquin-county-worknet:board-meeting:2026-12-16": {
+      "agenda_url": "https://sjcworknet.org/api/agendas/cmxjrtaoh0001kgt5lopledri/attachment/wdb-agenda-packet_20261216.pdf",
+      "board_name": "San Joaquin County WorkNet",
+      "delivery": "sent",
+      "meeting_date": "2026-12-16",
+      "meeting_type": "Board Meeting",
+      "recorded_at": "2026-12-12T07:42:03.625343+00:00",
+      "sha256": "ac4af631291d40cf0068b2dae50141f9c96c28b1e8bffa8d95f0346a64046f6f"
+    },
     "san-luis-obispo-county-wdb:board-meeting:2026-11-05": {
       "agenda_url": "https://www.slocounty.ca.gov/departments/social-services/workforce-development-board/forms-documents/meeting-agendas/workforce-development-board-(full-board)/wdb-2026-11-05-agenda-packet",
       "board_name": "San Luis Obispo County WDB",

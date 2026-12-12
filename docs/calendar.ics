@@ -10,144 +10,8 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:santa-clara-county-work2future:board-meeting:2026-12-10@cwa-local-board
- -meetings
-DTSTAMP:20261211T073529Z
-DTSTART;TZID=America/Los_Angeles:20261210T080000
-DTEND;TZID=America/Los_Angeles:20261210T090000
-SUMMARY:Santa Clara County (work2future) - Board Meeting
-LOCATION:San Jose Career Center\, 1608 Las Plumas Ave\, San José\, CA
-DESCRIPTION:Source page: https://www.work2future.org/calendar/board-meeting
- -2026-12-10-552-650-372/?occurrence=2026-12-10\nAgenda URL: https://www.wo
- rk2future.org/wp-content/uploads/2026/12/2026_12_10-BoardAgendaUpdated.pdf
- \nLocation: San Jose Career Center\, 1608 Las Plumas Ave\, San José\, CA\n
- Virtual link: https://sanjoseca.zoom.us/j/99936416367?pwd=Z8yxIjU3Iu7YLx1H
- IcZsQxTaY0xkiH.1\nConfidence notes: Profiled work2future extraction: board
-  and executive event cards are published\, canceled rows and youth/holiday
-  cards are excluded\, and detail pages provide agenda/location/virtual lin
- ks. Detail page parsed for agenda and virtual link and time.
-URL:https://www.work2future.org/wp-content/uploads/2026/12/2026_12_10-Board
- AgendaUpdated.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:alameda-county-wdb:board-meeting:2026-12-10@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
-DTSTART;TZID=America/Los_Angeles:20261210T090000
-DTEND;TZID=America/Los_Angeles:20261210T100000
-SUMMARY:Alameda County WDB - Board Meeting
-LOCATION:Gail Steele Multi-Service Center\, 24100 Amador Street\, 2nd Floor
-DESCRIPTION:Source page: https://acwdb.org/boards/\nAgenda URL: https://acw
- db.org/wp-content/uploads/2026/12/12.10.26-WDB-Packet.pdf\nLocation: Gail 
- Steele Multi-Service Center\, 24100 Amador Street\, 2nd Floor\nVirtual lin
- k: Not published\nConfidence notes: Profiled Alameda extraction: only Quar
- terly Board Meeting and Executive Committee links on the official Board an
- d Committees page are published. Agenda parsed for location and time.
-URL:https://acwdb.org/wp-content/uploads/2026/12/12.10.26-WDB-Packet.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:long-beach-win:board-meeting:2026-12-10@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
-DTSTART;TZID=America/Los_Angeles:20261210T090000
-DTEND;TZID=America/Los_Angeles:20261210T100000
-SUMMARY:Long Beach WIN - Board Meeting
-LOCATION:Long Beach Workforce Innovation Network\, Adult Career Services Ce
- nter\, 4811 Airport Plaza Dr. Ste 120
-DESCRIPTION:Source page: https://www.longbeach.gov/edo/talent-workforce/wor
- kforce-development-board/\nAgenda URL: Not found yet\nLocation: Long Beach
-  Workforce Innovation Network\, Adult Career Services Center\, 4811 Airpor
- t Plaza Dr. Ste 120\nVirtual link: Not published\nConfidence notes: Profil
- ed Long Beach extraction: dates come only from the LBWIN scheduled meeting
- s block\, not board member biography text.
-URL:https://www.longbeach.gov/edo/talent-workforce/workforce-development-bo
- ard/
-END:VEVENT
-BEGIN:VEVENT
-UID:ventura-county-wdb:board-meeting:2026-12-10@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
-DTSTART;TZID=America/Los_Angeles:20261210T090000
-DTEND;TZID=America/Los_Angeles:20261210T100000
-SUMMARY:Ventura County WDB - Board Meeting
-LOCATION:Area 805/HIVE\, 2nd Floor\, 555 Airport Way\, Camarillo 93010
-DESCRIPTION:Source page: https://workforce.venturacounty.gov/resources/meet
- ing-packets/\nAgenda URL: http://vcportal.ventura.org/wdb/current-meeting-
- packets/2026-12-10-wdb-meeting-packet.pdf\nLocation: Area 805/HIVE\, 2nd F
- loor\, 555 Airport Way\, Camarillo 93010\nVirtual link: Not published\nCon
- fidence notes: Profiled Ventura extraction: uses the official public Googl
- e Calendar ICS embedded on the WDB meeting page\; only full-board and exec
- utive committee events are published and canceled events are excluded.
-URL:http://vcportal.ventura.org/wdb/current-meeting-packets/2026-12-10-wdb-
- meeting-packet.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:south-bay-wib:executive-committee:2026-12-10@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
-DTSTART;TZID=America/Los_Angeles:20261210T093000
-DTEND;TZID=America/Los_Angeles:20261210T103000
-SUMMARY:South Bay WIB - Executive Committee
-LOCATION:11539 Hawthorne Blvd.\, 5th Floor\, Hawthorne\, CA 90250
-DESCRIPTION:Source page: https://www.sbwib.org/2026-meeting-agendas\nAgenda
-  URL: https://www.sbwib.org/_files/ugd/b8c0dc_843e751dd8804d64834b3b2e299d
- 6b08.pdf\nLocation: 11539 Hawthorne Blvd.\, 5th Floor\, Hawthorne\, CA 902
- 50\nVirtual link: https://us02web.zoom.us/j/85062416499?pwd=AbH5WWVObSbDUd
- pmx2CeMxyVb5jo2E.1\nConfidence notes: Profiled South Bay extraction: dates
-  are assigned to the section heading that precedes them on the annual meet
- ing agendas page\; date-labeled links are treated as agenda PDFs. Agenda p
- arsed for location and virtual link and time.
-URL:https://www.sbwib.org/_files/ugd/b8c0dc_843e751dd8804d64834b3b2e299d6b0
- 8.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:workforce-alliance-north-bay:board-meeting:2026-12-10@cwa-local-board-m
- eetings
-DTSTAMP:20261211T073529Z
-DTSTART;TZID=America/Los_Angeles:20261210T100000
-DTEND;TZID=America/Los_Angeles:20261210T110000
-SUMMARY:Workforce Alliance North Bay - Board Meeting
-LOCATION:10:00 AM – 12:00 PM
-DESCRIPTION:Source page: https://www.workforcealliancenorthbay.org/board-me
- etings/\nAgenda URL: https://www.workforcealliancenorthbay.org/wp-content/
- uploads/2026/12/Workforce-Alliance-Regional-Board_-AGENDA-12-10-2026-2.pdf
- \nLocation: 10:00 AM – 12:00 PM\nVirtual link: Not published\nConfidence n
- otes: Profiled sectioned extraction: dates are scoped to the official boar
- d or executive committee section and canceled rows are excluded.
-URL:https://www.workforcealliancenorthbay.org/wp-content/uploads/2026/12/Wo
- rkforce-Alliance-Regional-Board_-AGENDA-12-10-2026-2.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:san-diego-workforce-partnership:board-meeting:2026-12-10@cwa-local-boar
- d-meetings
-DTSTAMP:20261211T073529Z
-DTSTART;TZID=America/Los_Angeles:20261210T120000
-DTEND;TZID=America/Los_Angeles:20261210T130000
-SUMMARY:San Diego Workforce Partnership - Board Meeting
-LOCATION:
-DESCRIPTION:Source page: https://workforce.org/boards/workforce-development
- -board/agendas-minutes/\nAgenda URL: Not found yet\nLocation: Not publishe
- d\nVirtual link: Not published\nConfidence notes: Profiled San Diego extra
- ction: only the Upcoming Meetings section for the WDB Board and Executive 
- Committee is published\; audit/policy board rows are excluded and date-mat
- ched agenda links are attached.
-URL:https://workforce.org/boards/workforce-development-board/agendas-minute
- s/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-joaquin-county-worknet:board-meeting:2026-12-16@cwa-local-board-mee
- tings
-DTSTAMP:20261211T073529Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:San Joaquin County WorkNet - Board Meeting
-LOCATION:
-DESCRIPTION:Source page: https://sjcworknet.org/boards/wdb\nAgenda URL: Not
-  found yet\nLocation: Not published\nVirtual link: Not published\nConfiden
- ce notes: Confirmed official schedule fallback. Combined November/December
-  meeting verified from the official 2026 WDB schedule before the old URL w
- as retired.
-URL:https://sjcworknet.org/boards/wdb
-END:VEVENT
-BEGIN:VEVENT
 UID:kern-inyo-mono-wdb:board-meeting:2026-12-16@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20261216T070000
 DTEND;TZID=America/Los_Angeles:20261216T080000
 SUMMARY:Kern/Inyo/Mono WDB - Board Meeting
@@ -161,8 +25,27 @@ URL:https://www.employerstrainingresource.com/home/showpublisheddocument/22
  655/639138411480470000
 END:VEVENT
 BEGIN:VEVENT
+UID:san-joaquin-county-worknet:board-meeting:2026-12-16@cwa-local-board-mee
+ tings
+DTSTAMP:20261212T073935Z
+DTSTART;TZID=America/Los_Angeles:20261216T073000
+DTEND;TZID=America/Los_Angeles:20261216T083000
+SUMMARY:San Joaquin County WorkNet - Board Meeting
+LOCATION:6221 West Lane STE 105\, Stockton\, CA
+DESCRIPTION:Source page: https://sjcworknet.org/boards/wdb\nAgenda URL: htt
+ ps://sjcworknet.org/api/agendas/cmxjrtaoh0001kgt5lopledri/attachment/wdb-a
+ genda-packet_20261216.pdf\nLocation: 6221 West Lane STE 105\, Stockton\, C
+ A\nVirtual link: Not published\nConfidence notes: Profiled San Joaquin off
+ icial agenda API\; canceled/deleted records are excluded and agenda attach
+ ment\, time\, and location come from the same record. Confirmed official s
+ chedule fallback. Combined November/December meeting verified from the off
+ icial 2026 WDB schedule before the old URL was retired.
+URL:https://sjcworknet.org/api/agendas/cmxjrtaoh0001kgt5lopledri/attachment
+ /wdb-agenda-packet_20261216.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:madera-county-wdb:board-meeting:2026-12-17@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Madera County WDB - Board Meeting
@@ -179,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-county-wdb:board-meeting:2026-12-18@cwa-local-board-meeting
  s
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20261218T100000
 DTEND;TZID=America/Los_Angeles:20261218T110000
 SUMMARY:Los Angeles County WDB - Board Meeting
@@ -194,7 +77,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-workforce-partnership:executive-committee:2027-01-04@cwa-loca
  l-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270104T110000
 DTEND;TZID=America/Los_Angeles:20270104T120000
 SUMMARY:San Diego Workforce Partnership - Executive Committee
@@ -210,7 +93,7 @@ URL:https://workforce.org/boards/workforce-development-board/agendas-minute
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-seta:executive-committee:2027-01-07@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270107T160000
 DTEND;TZID=America/Los_Angeles:20270107T170000
 SUMMARY:Sacramento (SETA) - Executive Committee
@@ -228,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ventura-county-wdb:executive-committee:2027-01-14@cwa-local-board-meeti
  ngs
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270114T090000
 DTEND;TZID=America/Los_Angeles:20270114T100000
 SUMMARY:Ventura County WDB - Executive Committee
@@ -246,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-workforce-partnership:board-meeting:2027-01-14@cwa-local-boar
  d-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270114T120000
 DTEND;TZID=America/Los_Angeles:20270114T130000
 SUMMARY:San Diego Workforce Partnership - Board Meeting
@@ -262,7 +145,7 @@ URL:https://workforce.org/boards/workforce-development-board/agendas-minute
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-seta:executive-committee:2027-01-14@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270114T160000
 DTEND;TZID=America/Los_Angeles:20270114T170000
 SUMMARY:Sacramento (SETA) - Executive Committee
@@ -280,7 +163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fresno-regional-wdb:executive-committee:2027-01-20@cwa-local-board-meet
  ings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270120T080000
 DTEND;TZID=America/Los_Angeles:20270120T090000
 SUMMARY:Fresno Regional WDB - Executive Committee
@@ -295,7 +178,7 @@ URL:https://frwdb.net/event/executive-committee-meeting-36/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-seta:board-meeting:2027-01-27@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270127T090000
 DTEND;TZID=America/Los_Angeles:20270127T100000
 SUMMARY:Sacramento (SETA) - Board Meeting
@@ -312,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-workforce-partnership:executive-committee:2027-02-01@cwa-loca
  l-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270201T110000
 DTEND;TZID=America/Los_Angeles:20270201T120000
 SUMMARY:San Diego Workforce Partnership - Executive Committee
@@ -329,7 +212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-workforce-partnership:board-meeting:2027-02-11@cwa-local-boar
  d-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270211T120000
 DTEND;TZID=America/Los_Angeles:20270211T130000
 SUMMARY:San Diego Workforce Partnership - Board Meeting
@@ -345,7 +228,7 @@ URL:https://workforce.org/boards/workforce-development-board/agendas-minute
 END:VEVENT
 BEGIN:VEVENT
 UID:ventura-county-wdb:board-meeting:2027-02-18@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270218T090000
 DTEND;TZID=America/Los_Angeles:20270218T100000
 SUMMARY:Ventura County WDB - Board Meeting
@@ -363,7 +246,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-workforce-partnership:executive-committee:2027-03-01@cwa-loca
  l-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270301T110000
 DTEND;TZID=America/Los_Angeles:20270301T120000
 SUMMARY:San Diego Workforce Partnership - Executive Committee
@@ -379,7 +262,7 @@ URL:https://workforce.org/boards/workforce-development-board/agendas-minute
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-seta:executive-committee:2027-03-04@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270304T160000
 DTEND;TZID=America/Los_Angeles:20270304T170000
 SUMMARY:Sacramento (SETA) - Executive Committee
@@ -397,7 +280,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-workforce-partnership:board-meeting:2027-03-11@cwa-local-boar
  d-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270311T120000
 DTEND;TZID=America/Los_Angeles:20270311T130000
 SUMMARY:San Diego Workforce Partnership - Board Meeting
@@ -413,7 +296,7 @@ URL:https://workforce.org/boards/workforce-development-board/agendas-minute
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-seta:executive-committee:2027-03-11@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270311T160000
 DTEND;TZID=America/Los_Angeles:20270311T170000
 SUMMARY:Sacramento (SETA) - Executive Committee
@@ -431,7 +314,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ventura-county-wdb:executive-committee:2027-03-18@cwa-local-board-meeti
  ngs
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270318T090000
 DTEND;TZID=America/Los_Angeles:20270318T100000
 SUMMARY:Ventura County WDB - Executive Committee
@@ -449,7 +332,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-county-wdb:board-meeting:2027-03-19@cwa-local-board-meeting
  s
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270319T100000
 DTEND;TZID=America/Los_Angeles:20270319T110000
 SUMMARY:Los Angeles County WDB - Board Meeting
@@ -463,7 +346,7 @@ URL:https://www.ajcc.lacounty.gov/Home/Components/Calendar/Event/166/123
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-seta:board-meeting:2027-03-24@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270324T090000
 DTEND;TZID=America/Los_Angeles:20270324T100000
 SUMMARY:Sacramento (SETA) - Board Meeting
@@ -479,7 +362,7 @@ URL:https://www.seta.net/event/sacramento-works-inc-board-5/2027-03-24/
 END:VEVENT
 BEGIN:VEVENT
 UID:ventura-county-wdb:board-meeting:2027-04-15@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270415T090000
 DTEND;TZID=America/Los_Angeles:20270415T100000
 SUMMARY:Ventura County WDB - Board Meeting
@@ -495,7 +378,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fresno-regional-wdb:executive-committee:2027-04-21@cwa-local-board-meet
  ings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270421T080000
 DTEND;TZID=America/Los_Angeles:20270421T090000
 SUMMARY:Fresno Regional WDB - Executive Committee
@@ -509,7 +392,7 @@ URL:https://frwdb.net/event/executive-committee-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-seta:executive-committee:2027-05-06@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270506T160000
 DTEND;TZID=America/Los_Angeles:20270506T170000
 SUMMARY:Sacramento (SETA) - Executive Committee
@@ -527,7 +410,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ventura-county-wdb:executive-committee:2027-05-13@cwa-local-board-meeti
  ngs
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270513T090000
 DTEND;TZID=America/Los_Angeles:20270513T100000
 SUMMARY:Ventura County WDB - Executive Committee
@@ -542,7 +425,7 @@ URL:https://workforce.venturacounty.gov/resources/meeting-packets/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-seta:executive-committee:2027-05-13@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270513T160000
 DTEND;TZID=America/Los_Angeles:20270513T170000
 SUMMARY:Sacramento (SETA) - Executive Committee
@@ -559,7 +442,7 @@ URL:https://www.seta.net/event/sacramento-works-executive-committee-7/2027-
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-seta:board-meeting:2027-05-26@cwa-local-board-meetings
-DTSTAMP:20261211T073529Z
+DTSTAMP:20261212T073935Z
 DTSTART;TZID=America/Los_Angeles:20270526T090000
 DTEND;TZID=America/Los_Angeles:20270526T100000
 SUMMARY:Sacramento (SETA) - Board Meeting
