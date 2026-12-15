@@ -90,6 +90,15 @@
       "recorded_at": "2026-10-14T19:22:19.666733+00:00",
       "sha256": "34058303f6b185b1a281abf1a86a563dd591ebf5029f1eb7628193913e2d5f41"
     },
+    "madera-county-wdb:board-meeting:2026-12-17": {
+      "agenda_url": "https://www.maderaworkforce.org/wp-content/uploads/2026/12/WDB-Agenda-Packet-2026.12.17.pdf",
+      "board_name": "Madera County WDB",
+      "delivery": "sent",
+      "meeting_date": "2026-12-17",
+      "meeting_type": "Board Meeting",
+      "recorded_at": "2026-12-15T12:01:14.776398+00:00",
+      "sha256": "a4c6af61d3e55702d128a1e6b683f49b465320522c3d9f6f4ca0dfec85cb2347"
+    },
     "northern-rural-training-nortec:executive-committee:2026-10-22": {
       "agenda_url": "https://www.ncen.org/images/documents/meetings/2014_2015/Planning_Agenda_1014.pdf",
       "board_name": "Northern Rural Training (NoRTEC)",
