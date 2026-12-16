@@ -73,7 +73,7 @@
         "2026-10-21"
       ],
       "board_name": "Fresno Regional WDB",
-      "last_meeting_seen_at": "2026-12-15T23:21:50.613192-08:00",
+      "last_meeting_seen_at": "2026-12-16T14:36:55.358873-08:00",
       "local_area": "Fresno County",
       "meeting_dates": [
         "2026-07-15",
@@ -134,7 +134,7 @@
         "2026-09-03"
       ],
       "board_name": "Kern/Inyo/Mono WDB",
-      "last_meeting_seen_at": "2026-12-15T23:21:50.613192-08:00",
+      "last_meeting_seen_at": "2026-12-16T14:36:55.358873-08:00",
       "local_area": "Kern, Inyo, and Mono Counties",
       "meeting_dates": [
         "2025-02-06",
@@ -172,7 +172,7 @@
         "2026-06-11"
       ],
       "board_name": "Long Beach WIN",
-      "last_meeting_seen_at": "2026-12-15T23:21:50.613192-08:00",
+      "last_meeting_seen_at": "2026-12-16T14:36:55.358873-08:00",
       "local_area": "Cities of Long Beach and Signal Hill",
       "meeting_dates": [
         "2026-04-02",
@@ -203,7 +203,7 @@
     "los-angeles-county-wdb": {
       "agenda_dates": [],
       "board_name": "Los Angeles County WDB",
-      "last_meeting_seen_at": "2026-12-15T23:21:50.613192-08:00",
+      "last_meeting_seen_at": "2026-12-16T14:36:55.358873-08:00",
       "local_area": "Los Angeles County",
       "meeting_dates": [
         "2026-03-20",
@@ -219,7 +219,7 @@
         "2026-12-17"
       ],
       "board_name": "Madera County WDB",
-      "last_meeting_seen_at": "2026-12-15T23:21:50.613192-08:00",
+      "last_meeting_seen_at": "2026-12-16T14:36:55.358873-08:00",
       "local_area": "Madera County",
       "meeting_dates": [
         "2026-02-19",
@@ -372,7 +372,7 @@
     "sacramento-seta": {
       "agenda_dates": [],
       "board_name": "Sacramento (SETA)",
-      "last_meeting_seen_at": "2026-12-15T23:21:50.613192-08:00",
+      "last_meeting_seen_at": "2026-12-16T14:36:55.358873-08:00",
       "local_area": "Sacramento County",
       "meeting_dates": [
         "2026-07-09",
@@ -418,7 +418,7 @@
         "2026-09-28"
       ],
       "board_name": "San Diego Workforce Partnership",
-      "last_meeting_seen_at": "2026-12-15T23:21:50.613192-08:00",
+      "last_meeting_seen_at": "2026-12-16T14:36:55.358873-08:00",
       "local_area": "San Diego County",
       "meeting_dates": [
         "2026-05-14",
@@ -456,7 +456,7 @@
         "2026-12-16"
       ],
       "board_name": "San Joaquin County WorkNet",
-      "last_meeting_seen_at": "2026-12-15T23:21:50.613192-08:00",
+      "last_meeting_seen_at": "2026-12-16T14:36:55.358873-08:00",
       "local_area": "San Joaquin County",
       "meeting_dates": [
         "2026-02-25",
@@ -668,7 +668,7 @@
         "2026-12-10"
       ],
       "board_name": "Ventura County WDB",
-      "last_meeting_seen_at": "2026-12-15T23:21:50.613192-08:00",
+      "last_meeting_seen_at": "2026-12-16T14:36:55.358873-08:00",
       "local_area": "Ventura County",
       "meeting_dates": [
         "2026-01-15",
@@ -723,6 +723,6 @@
       "meeting_dates": []
     }
   },
-  "updated_at": "2026-12-15T23:21:50.613192-08:00",
+  "updated_at": "2026-12-16T14:36:55.358873-08:00",
   "version": 1
 }
