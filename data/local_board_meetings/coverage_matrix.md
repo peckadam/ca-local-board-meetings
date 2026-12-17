@@ -1,12 +1,12 @@
 # Local Board Coverage Matrix
 
-- Updated: 2026-12-16T14:36:55.358873-08:00
+- Updated: 2026-12-17T11:42:29.995213-08:00
 - Boards with at least one confirmed meeting date: 44 of 45
 - Boards with at least one agenda matched to a meeting: 30 of 45
 - Cadence documented with audited source context: 32 of 45
 - Cadence still partial: 13 of 45
-- Boards with at least one future meeting listed: 9 of 45
-- Boards needing meeting-coverage review: 39
+- Boards with at least one future meeting listed: 7 of 45
+- Boards needing meeting-coverage review: 40
 - Boards with all authoritative source access blocked: 4
 - Boards with a degraded secondary endpoint or verified fallback: 4
 
@@ -30,7 +30,7 @@
 | Golden Sierra Workforce Board / Alpine, El Dorado, and Placer Counties | yes | 2026-11-19 | yes | 0 / 0 | Not established | No future date; cadence unknown | documented | ok |
 | Humboldt County WDB / Humboldt County | yes | 2026-04-24 | NO | 0 / 0 | Quarterly | No future meeting despite known cadence | documented | ok |
 | Imperial County WDB / Imperial County | yes | 2026-05-27 | yes | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
-| Kern/Inyo/Mono WDB / Kern, Inyo, and Mono Counties | yes | 2026-12-16 | yes | 1 / 0 | Quarterly | Source partly degraded (agenda/executive/schedule); Future meeting listed | documented | degraded |
+| Kern/Inyo/Mono WDB / Kern, Inyo, and Mono Counties | yes | 2026-12-16 | yes | 0 / 0 | Quarterly | Source partly degraded (agenda/executive/schedule); No future meeting despite known cadence | documented | degraded |
 | Kings County WDB / Kings County | yes | 2026-03-12 | yes | 0 / 0 | Not established | Source access blocked (agenda/schedule); No future date; cadence unknown | partial | blocked |
 | Long Beach WIN / Cities of Long Beach and Signal Hill | yes | 2027-05-06 | yes | 3 / 0 | Every other month | Source partly degraded (agenda); Future meeting listed | documented | degraded |
 | Los Angeles City WDB / City of Los Angeles | yes | 2026-09-24 | yes | 0 / 0 | Quarterly | Source access blocked (agenda/executive/schedule); No future meeting despite known cadence | documented | blocked |
@@ -52,7 +52,7 @@
 | San Bernardino County WDB / San Bernardino County | yes | 2026-04-29 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | San Diego Workforce Partnership / San Diego County | yes | 2027-03-11 | yes | 6 / 0 | Other published cadence | Future meeting listed | partial | ok |
 | San Francisco OEWD / San Francisco City/County | yes | 2026-05-06 | NO | 0 / 0 | Quarterly | No future meeting despite known cadence | partial | ok |
-| San Joaquin County WorkNet / San Joaquin County | yes | 2026-12-16 | yes | 1 / 1 | Other published cadence | Future meeting listed | documented | ok |
+| San Joaquin County WorkNet / San Joaquin County | yes | 2026-12-16 | yes | 0 / 0 | Other published cadence | No future meeting despite known cadence | documented | ok |
 | San Luis Obispo County WDB / San Luis Obispo County | yes | 2026-12-09 | yes | 0 / 0 | Quarterly | No future meeting despite known cadence | documented | ok |
 | Santa Ana WDB / City of Santa Ana | yes | 2026-11-19 | NO | 0 / 0 | Every other month | No future meeting despite known cadence | documented | ok |
 | Santa Barbara County WDB / Santa Barbara County | yes | 2026-11-18 | yes | 0 / 0 | Not established | No future date; cadence unknown | documented | ok |
