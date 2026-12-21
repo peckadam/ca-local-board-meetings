@@ -1,6 +1,6 @@
 # Local Board Coverage Matrix
 
-- Updated: 2026-12-20T11:17:26.057323-08:00
+- Updated: 2026-12-21T14:35:19.702942-08:00
 - Boards with at least one confirmed meeting date: 44 of 45
 - Boards with at least one agenda matched to a meeting: 30 of 45
 - Cadence documented with audited source context: 32 of 45
@@ -46,7 +46,7 @@
 | Orange County WDB / Orange County | yes | 2026-10-28 | yes | 0 / 0 | Not established | No future date; cadence unknown | documented | ok |
 | Richmond WDB / City of Richmond | yes | 2026-11-12 | yes | 0 / 0 | Every other month | No future meeting despite known cadence | documented | ok |
 | Riverside County WDB / Riverside County | yes | 2026-12-09 | yes | 0 / 0 | Other published cadence | Source partly degraded (agenda/executive/schedule); No future meeting despite known cadence | documented | degraded |
-| SELACO WDB / Artesia, Bellflower, Cerritos, Downey, Lakewood, Norwalk | yes | 2026-11-30 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
+| SELACO WDB / Artesia, Bellflower, Cerritos, Downey, Lakewood, Norwalk | yes | 2026-12-15 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | Sacramento (SETA) / Sacramento County | yes | 2027-05-26 | NO | 9 / 0 | Every other month | Future meeting listed | documented | ok |
 | San Benito County WDB / San Benito County | yes | 2021-10-12 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | San Bernardino County WDB / San Bernardino County | yes | 2026-04-29 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
