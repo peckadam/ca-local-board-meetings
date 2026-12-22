@@ -1,6 +1,6 @@
 # Local Board Coverage Matrix
 
-- Updated: 2026-12-21T14:35:19.702942-08:00
+- Updated: 2026-12-22T12:49:49.790125-08:00
 - Boards with at least one confirmed meeting date: 44 of 45
 - Boards with at least one agenda matched to a meeting: 30 of 45
 - Cadence documented with audited source context: 32 of 45
@@ -35,7 +35,7 @@
 | Long Beach WIN / Cities of Long Beach and Signal Hill | yes | 2027-05-06 | yes | 3 / 0 | Every other month | Source partly degraded (agenda); Future meeting listed | documented | degraded |
 | Los Angeles City WDB / City of Los Angeles | yes | 2026-09-24 | yes | 0 / 0 | Quarterly | Source access blocked (agenda/executive/schedule); No future meeting despite known cadence | documented | blocked |
 | Los Angeles County WDB / Los Angeles County | yes | 2027-06-25 | NO | 1 / 0 | Quarterly | Source partly degraded (agenda/schedule); Future meeting listed | documented | degraded |
-| Madera County WDB / Madera County | yes | 2027-02-18 | yes | 1 / 0 | Every other month | Future meeting listed | documented | ok |
+| Madera County WDB / Madera County | yes | 2027-02-18 | yes | 3 / 0 | Every other month | Future meeting listed | documented | ok |
 | Merced County WDB / Merced County | yes | 2026-06-08 | yes | 0 / 0 | Quarterly | No future meeting despite known cadence | documented | ok |
 | Monterey County WDB / Monterey County | yes | 2026-06-25 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | Mother Lode Workforce Development Board / Amador, Calaveras, Mariposa, and Tuolumne Counties | yes | 2026-11-19 | NO | 0 / 0 | Quarterly | No future meeting despite known cadence | documented | ok |
