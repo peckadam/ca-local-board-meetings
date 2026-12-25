@@ -2900,3 +2900,24 @@ Moved Permanently
 - Warning: Los Angeles County WDB - agenda,schedule - HTTP Error 403: Forbidden
 - Warning: Madera County WDB - executive - Command '['curl', '-L', '--fail', '--silent', '--show-error', '--max-time', '8', '--max-filesize', '26214400', '-A', 'Mozilla/5.0 (compatible; CWA-local-board-meeting-monitor/0.1; +https://calworkforce.org)', '-H', 'Accept: text/html,application/pdf,*/*;q=0.8', 'https://www.maderaworkforce.org/wdb/executive-committee-meetings/']' returned non-zero exit status 28.
 
+## 2026-12-25T12:31:12.437587-08:00 (dry-run)
+
+- Boards checked: 45
+- Meetings found: 27
+- Missing agendas within 72 hours: 0
+- Agenda notifications sent: 0
+- Boards with meeting history: 44 of 45
+- Boards with agenda history: 30 of 45
+- Failures requiring human review: 6
+- Degraded source warnings: 4
+- Review: Anaheim WDB - https://www.anaheim.net/AgendaCenter/Workforce-Development-Board-24 - HTTP Error 403: Forbidden
+- Review: Contra Costa County WDB - https://contra-costa.legistar.com/Calendar.aspx - HTTP Error 403: Forbidden
+- Review: Kings County WDB - https://www.countyofkingsca.gov/departments/general-services/jto - HTTP Error 403: Forbidden
+- Review: Los Angeles City WDB - https://wiblacity.novusagenda.com/agendapublic/meetingsgeneral.aspx - Command '['curl', '-L', '--fail', '--silent', '--show-error', '--max-time', '8', '--max-filesize', '26214400', '-A', 'Mozilla/5.0 (compatible; CWA-local-board-meeting-monitor/0.1; +https://calworkforce.org)', '-H', 'Accept: text/html,application/pdf,*/*;q=0.8', 'https://wiblacity.novusagenda.com/agendapublic/meetingsgeneral.aspx']' returned non-zero exit status 7.
+- Review: Riverside County WDB - https://rivcoworkforce.org/workforce-development-board - HTTP Error 403: Forbidden
+- Review: Riverside County WDB - https://rivcoworkforce.org/executive-committee - HTTP Error 403: Forbidden
+- Warning: Kern/Inyo/Mono WDB - agenda,schedule - HTTP Error 403: Forbidden
+- Warning: Kern/Inyo/Mono WDB - executive - HTTP Error 403: Forbidden
+- Warning: Long Beach WIN - agenda - robots.txt disallows fetching https://longbeach.primegov.com/api/v2/PublicPortal/ListUpcomingMeetingsByCommitteeId?committeeId=126
+- Warning: Los Angeles County WDB - agenda,schedule - HTTP Error 403: Forbidden
+
