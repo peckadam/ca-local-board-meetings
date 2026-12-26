@@ -1,6 +1,6 @@
 # Local Board Coverage Matrix
 
-- Updated: 2026-12-25T12:31:12.437587-08:00
+- Updated: 2026-12-26T11:23:58.141329-08:00
 - Boards with at least one confirmed meeting date: 44 of 45
 - Boards with at least one agenda matched to a meeting: 30 of 45
 - Cadence documented with audited source context: 32 of 45
@@ -63,7 +63,7 @@
 | South Bay WIB / Inglewood, Torrance, Carson, Hawthorne, Lawndale, El Segundo, Gardena, Lomita, Hermosa Beach, and Manhattan Beach, Redondo Beach | yes | 2026-12-10 | yes | 0 / 0 | Other published cadence | No future meeting despite known cadence | documented | ok |
 | Stanislaus County WDB / Stanislaus County | yes | 2026-12-07 | yes | 0 / 0 | Not established | No future date; cadence unknown | documented | ok |
 | Tulare County WIB / Tulare County | yes | 2026-12-09 | yes | 0 / 0 | Monthly | No future meeting despite known cadence | documented | ok |
-| Ventura County WDB / Ventura County | yes | 2027-05-13 | yes | 5 / 0 | Other published cadence | Future meeting listed | documented | ok |
+| Ventura County WDB / Ventura County | yes | 2027-06-24 | yes | 6 / 0 | Other published cadence | Future meeting listed | documented | ok |
 | Verdugo WDB / Burbank, Glendale, La Cañada Flintridge | yes | 2026-03-11 | NO | 0 / 0 | Not established | No future date; cadence unknown | partial | ok |
 | Workforce Alliance North Bay / Lake, Marin, Mendocino, Napa | yes | 2026-12-10 | yes | 0 / 0 | Not established | No future date; cadence unknown | documented | ok |
 | Yolo County WDB / Yolo County | NO |  | NO | 0 / 0 | Every other month | No meeting date ever found; No future meeting despite known cadence | partial | ok |
