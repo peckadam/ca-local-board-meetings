@@ -73,7 +73,7 @@
         "2026-10-21"
       ],
       "board_name": "Fresno Regional WDB",
-      "last_meeting_seen_at": "2026-12-31T13:21:51.507694-08:00",
+      "last_meeting_seen_at": "2027-01-01T13:40:40.686509-08:00",
       "local_area": "Fresno County",
       "meeting_dates": [
         "2026-07-15",
@@ -91,7 +91,7 @@
         "2026-11-19"
       ],
       "board_name": "Golden Sierra Workforce Board",
-      "last_meeting_seen_at": "2026-11-19T14:39:09.430999-08:00",
+      "last_meeting_seen_at": "2027-01-01T13:40:40.686509-08:00",
       "local_area": "Alpine, El Dorado, and Placer Counties",
       "meeting_dates": [
         "2026-04-27",
@@ -104,7 +104,8 @@
         "2026-05-07",
         "2026-05-21",
         "2026-09-17",
-        "2026-11-19"
+        "2026-11-19",
+        "2027-01-21"
       ]
     },
     "humboldt-county-wdb": {
@@ -172,7 +173,7 @@
         "2026-06-11"
       ],
       "board_name": "Long Beach WIN",
-      "last_meeting_seen_at": "2026-12-31T13:21:51.507694-08:00",
+      "last_meeting_seen_at": "2027-01-01T13:40:40.686509-08:00",
       "local_area": "Cities of Long Beach and Signal Hill",
       "meeting_dates": [
         "2026-04-02",
@@ -203,7 +204,7 @@
     "los-angeles-county-wdb": {
       "agenda_dates": [],
       "board_name": "Los Angeles County WDB",
-      "last_meeting_seen_at": "2026-12-31T13:21:51.507694-08:00",
+      "last_meeting_seen_at": "2027-01-01T13:40:40.686509-08:00",
       "local_area": "Los Angeles County",
       "meeting_dates": [
         "2026-03-20",
@@ -219,7 +220,7 @@
         "2026-12-17"
       ],
       "board_name": "Madera County WDB",
-      "last_meeting_seen_at": "2026-12-31T13:21:51.507694-08:00",
+      "last_meeting_seen_at": "2027-01-01T13:40:40.686509-08:00",
       "local_area": "Madera County",
       "meeting_dates": [
         "2026-02-19",
@@ -314,7 +315,7 @@
     "oakland-wdb": {
       "agenda_dates": [],
       "board_name": "Oakland WDB",
-      "last_meeting_seen_at": "2026-12-31T13:21:51.507694-08:00",
+      "last_meeting_seen_at": "2027-01-01T13:40:40.686509-08:00",
       "local_area": "City of Oakland",
       "meeting_dates": [
         "2026-02-26",
@@ -377,7 +378,7 @@
     "sacramento-seta": {
       "agenda_dates": [],
       "board_name": "Sacramento (SETA)",
-      "last_meeting_seen_at": "2026-12-31T13:21:51.507694-08:00",
+      "last_meeting_seen_at": "2027-01-01T13:40:40.686509-08:00",
       "local_area": "Sacramento County",
       "meeting_dates": [
         "2026-07-09",
@@ -423,7 +424,7 @@
         "2026-09-28"
       ],
       "board_name": "San Diego Workforce Partnership",
-      "last_meeting_seen_at": "2026-12-31T13:21:51.507694-08:00",
+      "last_meeting_seen_at": "2027-01-01T13:40:40.686509-08:00",
       "local_area": "San Diego County",
       "meeting_dates": [
         "2026-05-14",
@@ -674,7 +675,7 @@
         "2026-12-10"
       ],
       "board_name": "Ventura County WDB",
-      "last_meeting_seen_at": "2026-12-31T13:21:51.507694-08:00",
+      "last_meeting_seen_at": "2027-01-01T13:40:40.686509-08:00",
       "local_area": "Ventura County",
       "meeting_dates": [
         "2026-01-15",
@@ -730,6 +731,6 @@
       "meeting_dates": []
     }
   },
-  "updated_at": "2026-12-31T13:21:51.507694-08:00",
+  "updated_at": "2027-01-01T13:40:40.686509-08:00",
   "version": 1
 }
